@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=dnd-map-maker
+Exec=dnd-map-maker
+Icon=dnd-map-maker
+Categories=Development;
+Terminal=false
+Keywords=wails
+Version=1.0
+StartupNotify=false
