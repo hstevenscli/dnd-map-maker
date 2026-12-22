@@ -1,6 +1,9 @@
 <script lang="ts">
+    import { getCurrentTool, getRectangleSelectionSize } from "./state.svelte";
+
     let navBurger: HTMLElement;
     let navMenu: HTMLElement;
+    let currentTool = $derived(getCurrentTool());
 
     function toggleBurger(): void {
         navBurger.classList.toggle("is-active");
@@ -28,7 +31,12 @@
 
     <div onclick={toggleBurger} bind:this={navMenu} class="navbar-menu">
         <div class="navbar-start">
-            <a class="navbar-item"> Home </a>
+            <div class="navbar-item">
+                <b
+                    >{currentTool.charAt(0).toUpperCase() +
+                        currentTool.slice(1)}: {getRectangleSelectionSize()}</b
+                >
+            </div>
         </div>
 
         <div class="navbar-end">
